@@ -41,6 +41,9 @@ p, li { color: var(--ink); }
 .card p { margin: 0; }
 a { color: var(--accent); }
 .btn { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 14px; min-height: 48px; }
+.store { margin: 20px 0 22px; }
+.store a { display: inline-block; border-radius: 9px; }
+.store img { display: block; width: 168px; height: 56px; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-soft); }
 footer a { color: var(--ink-soft); }
 @media (max-width: 480px) {
